@@ -1,0 +1,1 @@
+https://www.juniper.net/techpubs/en_US/release-independent/junos-pyez/information-products/pathway-pages/index.html

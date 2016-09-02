@@ -1,1 +1,0 @@
-https://techwiki.juniper.net/Projects/Junos_PyEZ
